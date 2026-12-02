@@ -26,7 +26,7 @@ automation, network diagnostics, monitoring, and homelab infrastructure.
 
 | Project | What it does |
 |---|---|
-| 🪟 [GlideZones](https://github.com/Vaso73/GlideZones) | Custom window layouts per monitor on Windows. [Download the latest release](https://github.com/Vaso73/GlideZones/releases/latest) |
+| 🪟 [GlideZones](https://github.com/Vaso73/GlideZones) | Custom window layouts per monitor on Windows. |
 | 🖥️ [TermHub Public](https://github.com/Vaso73/TermHub-Public) | Public Demo channel for a portable admin terminal workspace |
 | ⚡ [QuickSSH](https://github.com/Vaso73/Flow.Launcher.Plugin.QuickSSH) | Manage SSH profiles, keys, config imports, and reusable remote actions from Flow Launcher |
 | 📡 [MultiPingMonitor](https://github.com/Vaso73/MultiPingMonitor) | Public Free releases of the portable Windows network monitor; Sponsor Pro adds Compact Mode, Live Ping, and private updates |
