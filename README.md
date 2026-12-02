@@ -29,7 +29,7 @@ automation, network diagnostics, monitoring, and homelab infrastructure.
 | 🪟 [GlideZones](https://github.com/Vaso73/GlideZones) | Custom window layouts per monitor on Windows. |
 | 🖥️ [TermHub Public](https://github.com/Vaso73/TermHub-Public) | Public Demo channel for a portable admin terminal workspace |
 | ⚡ [QuickSSH](https://github.com/Vaso73/Flow.Launcher.Plugin.QuickSSH) | Manage SSH profiles, keys, config imports, and reusable remote actions from Flow Launcher |
-| 📡 [MultiPingMonitor](https://github.com/Vaso73/MultiPingMonitor) | Public Free releases of the portable Windows network monitor; Sponsor Pro adds Compact Mode, Live Ping, and private updates |
+| 📡&nbsp;[MultiPingMonitor](https://github.com/Vaso73/MultiPingMonitor) | Public Free releases of the portable Windows network monitor; Sponsor Pro adds Compact Mode, Live Ping, and private updates |
 | 🚀 [WinPerf](https://github.com/Vaso73/WinPerf) | Public Free releases for iperf3 and Ookla checks; Sponsor Pro adds the full testing toolkit and private updates |
 | 🧰 [ProxMenux](https://github.com/MacRimi/ProxMenux) | Contributing fixes and polish to Proxmox homelab tooling |
 
