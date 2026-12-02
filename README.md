@@ -15,6 +15,7 @@ automation, network diagnostics, monitoring, and homelab infrastructure.
 
 ## 🎯 Current Focus
 
+- 🪟 **GlideZones** - free, open-source portable app for custom window layouts on Windows
 - 🖥️ **TermHub** - portable admin terminal workspace with a Public Demo channel
 - ⚡ **QuickSSH** - Flow Launcher plugin for SSH profiles and remote actions
 - 📡 **MultiPingMonitor** - portable Windows network monitor with Public Free builds
@@ -25,6 +26,7 @@ automation, network diagnostics, monitoring, and homelab infrastructure.
 
 | Project | What it does |
 |---|---|
+| 🪟 [GlideZones](https://github.com/Vaso73/GlideZones) | Custom window layouts per monitor on Windows. [Download the latest release](https://github.com/Vaso73/GlideZones/releases/latest) |
 | 🖥️ [TermHub Public](https://github.com/Vaso73/TermHub-Public) | Public Demo channel for a portable admin terminal workspace |
 | ⚡ [QuickSSH](https://github.com/Vaso73/Flow.Launcher.Plugin.QuickSSH) | Manage SSH profiles, keys, config imports, and reusable remote actions from Flow Launcher |
 | 📡 [MultiPingMonitor](https://github.com/Vaso73/MultiPingMonitor) | Public Free releases of the portable Windows network monitor; Sponsor Pro adds Compact Mode, Live Ping, and private updates |
