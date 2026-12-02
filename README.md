@@ -22,7 +22,15 @@ GlideZones is now publicly available as a free, open-source Windows app for cust
 | ⚡ [QuickSSH](https://github.com/Vaso73/Flow.Launcher.Plugin.QuickSSH) | SSH profiles and reusable remote actions in Flow Launcher. |
 | 📡&nbsp;[MultiPingMonitor](https://github.com/Vaso73/MultiPingMonitor) | Portable Windows network monitor (Public Free and Sponsor Pro). |
 | 🚀 [WinPerf](https://github.com/Vaso73/WinPerf) | Network speed tests with iperf3 and Ookla (Public Free and Sponsor Pro). |
-| 🧰 [ProxMenux](https://github.com/MacRimi/ProxMenux) | Contributions to LXC management, Monitor, and Slovak localization. [Merged PRs](https://github.com/MacRimi/ProxMenux/pulls?q=is%3Apr+is%3Amerged+author%3AVaso73) |
+
+## 🤝 Open Source Contributions
+
+- **ProxMenux** · LXC management, Monitor, and Slovak localization. [Merged pull requests](https://github.com/MacRimi/ProxMenux/pulls?q=is%3Apr+is%3Amerged+author%3AVaso73)
+- **Rclone Manager** · Slovak localization and Windows mount improvements. [Merged pull requests](https://github.com/Zarestia-Dev/rclone-manager/pulls?q=is%3Apr+is%3Amerged+author%3AVaso73)
+- **3X-UI** · [Slovak localization](https://github.com/MHSanaei/3x-ui/commit/052b11d2bc468ca6d08039872dcd4985f1678626) and [monitoring and UI fixes](https://github.com/MHSanaei/3x-ui/pulls?q=is%3Apr+is%3Amerged+author%3AVaso73).
+- **DockFlare** · [Slovak localization](https://github.com/ChrispyBacon-dev/DockFlare/pull/379) and a [tunnel metadata fix](https://github.com/ChrispyBacon-dev/DockFlare/pull/404).
+- **CortenDesk** · [Slovak localization](https://github.com/marcpope/cortendesk/pull/141#issuecomment-6635317885), included in version 1.21.0.
+- **WUView** · [Slovak translation contributed to the project](https://github.com/Timthreetwelve/WUView/issues/59).
 
 ## 🛠️ What I Like Building
 
