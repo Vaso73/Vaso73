@@ -31,6 +31,7 @@ GlideZones is now publicly available as a free, open-source Windows app for cust
 - **DockFlare** · [Slovak localization](https://github.com/ChrispyBacon-dev/DockFlare/pull/379) and a [tunnel metadata fix](https://github.com/ChrispyBacon-dev/DockFlare/pull/404).
 - **CortenDesk** · [Slovak localization](https://github.com/marcpope/cortendesk/pull/141#issuecomment-6635317885), included in version 1.21.0.
 - **WUView** · [Slovak translation contributed to the project](https://github.com/Timthreetwelve/WUView/issues/59).
+- **WindowGrid** · English and Slovak localization and a window picker for the remaining grid space. [Included in WindowGrid 1.82](https://github.com/WestMc002/WindowGrid/releases/tag/v1.82.2026.1201)
 
 ## 🛠️ What I Like Building
 
